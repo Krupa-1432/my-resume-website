@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-data | Krupa Ghavalkar</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .biodata {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .biodata h1 {
+            text-align: center;
+            color: #0b1d3a;
+            margin-bottom: 25px;
+        }
+
+        .biodata h2 {
+            color: #172f57;
+            margin: 25px 0 12px;
+            border-bottom: 2px solid #93c5fd;
+            padding-bottom: 8px;
+        }
+
+        .biodata table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .biodata td {
+            padding: 12px;
+            border: 1px solid #dbe3ef;
+        }
+
+        .biodata td:first-child {
+            font-weight: bold;
+            width: 35%;
+            background: #f4f7fc;
+        }
+
+        .biodata ul {
+            padding-left: 25px;
+            line-height: 1.8;
+        }
+
+        .print-btn {
+            display: block;
+            margin: 25px auto 0;
+            padding: 11px 25px;
+            background: #0b1d3a;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        @media print {
+            .navbar, footer, .print-btn {
+                display: none;
+            }
+
+            .biodata {
+                box-shadow: none;
+                margin: 0;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .biodata {
+                margin: 20px 12px;
+                padding: 18px;
+            }
+
+            .biodata td {
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="logo">Krupa Ghavalkar</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html" class="active">Bio-data</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- BIO-DATA SECTION -->
+    <section class="biodata">
+
+        <h1>MY BIO-DATA</h1>
+
+        <h2>Personal Details</h2>
+
+        <table>
+            <tr>
+                <td>Full Name</td>
+                <td>Krupa Ghavalkar</td>
+            </tr>
+            <tr>
+                <td>USN</td>
+                <td>2AV24CS052</td>
+            </tr>
+            <tr>
+                <td>Date of Birth</td>
+                <td>Enter Your Date of Birth</td>
+            </tr>
+            <tr>
+                <td>Gender</td>
+                <td>Female</td>
+            </tr>
+            <tr>
+                <td>Nationality</td>
+                <td>Indian</td>
+            </tr>
+            <tr>
+                <td>Languages Known</td>
+                <td>Kannada, Hindi, English</td>
+            </tr>
+            <tr>
+                <td>Location</td>
+                <td>Hubli-Dharwad, Karnataka</td>
+            </tr>
+            <tr>
+                <td>Email</td>
+                <td>ghavalkark@gmail.com</td>
+            </tr>
+            <tr>
+                <td>Phone</td>
+                <td>7676287238</td>
+            </tr>
+        </table>
+
+        <h2>Educational Details</h2>
+
+        <table>
+            <tr>
+                <td>Qualification</td>
+                <td>B.E. Computer Science and Engineering</td>
+            </tr>
+            <tr>
+                <td>College</td>
+                <td>AGMR Engineering College, Varur, Hubli</td>
+            </tr>
+            <tr>
+                <td>Current Semester</td>
+                <td>5th Semester</td>
+            </tr>
+            <tr>
+                <td>CGPA</td>
+                <td>7.33</td>
+            </tr>
+            <tr>
+                <td>PUC College</td>
+                <td>Vidhya P. Hanchinmani</td>
+            </tr>
+            <tr>
+                <td>PUC Percentage</td>
+                <td>80%</td>
+            </tr>
+            <tr>
+                <td>SSLC School</td>
+                <td>Shree Sai Vidhyaneketan Residential CBSE School</td>
+            </tr>
+            <tr>
+                <td>SSLC Percentage</td>
+                <td>81%</td>
+            </tr>
+        </table>
+
+        <h2>Technical Skills</h2>
+        <ul>
+            <li>C Programming</li>
+            <li>Java</li>
+            <li>Python</li>
+            <li>HTML and CSS</li>
+            <li>JavaScript</li>
+            <li>MySQL</li>
+        </ul>
+
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Learning New Technologies</li>
+            <li>Coding</li>
+            <li>Listening to Music</li>
+        </ul>
+
+        <h2>Declaration</h2>
+        <p>
+            I hereby declare that the information provided above is true
+            and correct to the best of my knowledge.
+        </p>
+
+        <button class="print-btn" onclick="window.print()">
+            Print Bio-data
+        </button>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Krupa Ghavalkar. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
